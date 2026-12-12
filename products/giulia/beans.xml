@@ -18,27 +18,27 @@
   </project>
   <project path="hardware/qcom/gps" name="oplus-8650-clo/android_hardware_qcom_gps" remote="aospa" revision="calcite-8650" />
   <project path="vendor/qcom/opensource/agm" name="oplus-8650-clo/android_vendor_qcom_opensource_agm" remote="aospa" revision="calcite-8650" />
-  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="clo-op13r/android_hardware_qcom_audio" remote="github" revision="celerity">
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="aospa-f/android_hardware_qcom_audio" remote="github" revision="celerity">
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio_vendor_product.mk" src="configs/audio_vendor_product.mk" />
     <linkfile dest="vendor/qcom/defs/product-defs/vendor/audio-techpack.mk" src="configs/pineapple/audio-techpack.mk" />
   </project>
   <project path="vendor/qcom/opensource/audioreach-graphservices" name="oplus-8650-clo/android_vendor_qcom_opensource_audioreach-graphservices" remote="aospa" revision="calcite-8650" />
   <project path="vendor/qcom/opensource/pal" name="oplus-8650-clo/android_vendor_qcom_opensource_arpal-lx" remote="aospa" revision="calcite-8650" />
   <project path="vendor/qcom/opensource/audio-hal/st-hal-ar" name="oplus-8650-clo/android_vendor_qcom_opensource_audio-hal_st-hal-ar" remote="aospa" revision="calcite-8650" />
-  <project path="device/oneplus/giulia" name="clo-op13r/android_device_oneplus_giulia" remote="github" revision="celerity" />
-  <project path="device/oneplus/sm8650-common" name="clo-op13r/android_device_oneplus_sm8650-common" remote="github" revision="celerity" />
-  <project path="vendor/oneplus/giulia" name="clo-op13r/android_vendor_oneplus_giulia" remote="github" revision="celerity" />
-  <project path="vendor/oneplus/sm8650-common" name="clo-op13r/android_vendor_oneplus_sm8650-common" remote="github" revision="celerity" />
-  <project path="hardware/oplus" name="clo-op13r/android_hardware_oplus" remote="github" revision="celerity" />
+  <project path="device/oneplus/giulia" name="aospa-f/device_oneplus_giulia" remote="github" revision="celerity" />
+  <project path="device/oneplus/sm8650-common" name="aospa-f/device_oneplus_sm8650-common" remote="github" revision="celerity" />
+  <project path="vendor/oneplus/giulia" name="aospa-f/android_vendor_oneplus_giulia" remote="github" revision="celerity" />
+  <project path="vendor/oneplus/sm8650-common" name="aospa-f/android_vendor_oneplus_sm8650-common" remote="github" revision="celerity" />
+  <project path="hardware/oplus" name="aospa-f/hardware_oplus" remote="github" revision="celerity" />
   <project path="vendor/sony/dolby" name="clo-for-giulia/proprietary_vendor_sony_dolby" remote="github" revision="16" />
   <project path="packages/apps/LunarisDolby" name="aosp-for-giulia/android_packages_apps_LunarisDolby" remote="github" revision="16" />
   <remove-project name="AOSPA/android_vendor_qcom-opensource_vibrator" />
   <project path="vendor/qcom/opensource/vibrator" name="yaap/vendor_qcom_opensource_vibrator" remote="github" revision="sixteen" />
   <project path="vendor/ConsumerIRApp" name="oplus-8650-clo/android_vendor_ConsumerIRApp" remote="github" revision="calcite" />
   <remove-project name="LineageOS/android_packages_apps_Aperture" />
-  <project path="packages/apps/Aperture" name="clo-op13r/android_packages_apps_Aperture" revision="lineage-24.0" remote="github" />
+  <project path="packages/apps/Aperture" name="aospa-f/android_packages_apps_Aperture" revision="lineage-24.0" remote="github" />
   <remove-project name="Project-PenguinOS/build_make" />
-  <project path="build/make" name="clo-op13r/build_make" remote="github" revision="celerity">
+  <project path="build/make" name="aospa-f/aospa_build_make" remote="github" revision="celerity">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -47,18 +47,18 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
   <remove-project name="Project-PenguinOS/build_soong" />
-  <project path="build/soong" name="clo-op13r/build_soong" remote="github" revision="celerity">
+  <project path="build/soong" name="aospa-f/aospa_build_soong" remote="github" revision="celerity">
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
   <remove-project name="Project-PenguinOS/hardware_interfaces" />
-  <project path="hardware/interfaces" name="clo-op13r/hardware_interfaces" remote="github" revision="celerity" />
+  <project path="hardware/interfaces" name="aospa-f/aospa_hardware_interfaces" remote="github" revision="celerity" />
   <remove-project name="Project-PenguinOS/device_qcom_common" />
-  <project path="device/qcom/common" name="clo-op13r/device_qcom_common" remote="github" revision="celerity">
+  <project path="device/qcom/common" name="aospa-f/device_qcom_common" remote="github" revision="celerity">
     <linkfile dest="vendor/qcom/build/tasks/generate_extra_images.mk" src="generate_extra_images.mk" />
   </project>
   <remove-project name="Project-PenguinOS/vendor_qcom_common" />
-  <project path="vendor/qcom/common" name="clo-op13r/vendor_qcom_common" remote="github" revision="celerity" />
+  <project path="vendor/qcom/common" name="aospa-f/vendor_qcom_common" remote="github" revision="celerity" />
   <remove-project name="Project-PenguinOS/android_hardware_qcom_thermal" />
-  <project path="vendor/qcom/opensource/thermal-hal" name="clo-op13r/android_hardware_qcom_thermal" remote="github" revision="celerity" />
+  <project path="vendor/qcom/opensource/thermal-hal" name="aospa-f/android_hardware_qcom_thermal" remote="github" revision="celerity" />
 </manifest>
